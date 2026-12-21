@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" href="data:,">
     <title>Kreuzworträtsel</title>
     <style>
         :root {
@@ -244,21 +245,22 @@
     <script>
         // Wortliste mit Positionen (row = Zeile, col = Spalte, dir = 'H' für Waagerecht, 'V' für Senkrecht)
         const words = [
-            { num: 1, word: "ENGLISCHUNTERRICHT", row: 2, col: 0, dir: "H", clue: "Schulfach für 'Hello' und Grammatik" },
-            { num: 2, word: "TISCHTENNIS", row: 0, col: 8, dir: "V", clue: "Rückschlagspiel mit kleinem weißen Ball" },
-            { num: 3, word: "BASKETBALL", row: 1, col: 14, dir: "V", clue: "Sportart mit Korb und orangenem Ball" },
-            { num: 4, word: "FINLAND", row: 5, col: 4, dir: "H", clue: "Land der tausend Seen (engl. Schreibweise)" },
-            { num: 5, word: "LÖBEJÜN", row: 2, col: 3, dir: "V", clue: "Ort in Sachsen-Anhalt (zu Wettin-Löbejün)" },
-            { num: 6, word: "WETTIN", row: 6, col: 12, dir: "H", clue: "Geschichtsträchtige Stadt an der Saale" },
-            { num: 7, word: "SAUNA", row: 8, col: 6, dir: "H", clue: "Hier schwitzt man freiwillig bei 90 Grad" },
-            { num: 8, word: "JENA", row: 0, col: 1, dir: "V", clue: "Thüringer Universitätsstadt (Optik)" },
-            { num: 9, word: "RADIOHEAD", row: 10, col: 2, dir: "H", clue: "Britische Rockband ('Creep')" },
-            { num: 10, word: "MARIJUANA", row: 3, col: 17, dir: "V", clue: "Getrocknete Blüten der Hanfpflanze" },
-            { num: 11, word: "LACHKICK", row: 12, col: 7, dir: "H", clue: "Wenn man einfach nicht aufhören kann zu lachen" },
-            { num: 12, word: "GYM", row: 10, col: 12, dir: "V", clue: "Anderes Wort für Fitnessstudio" }
+            { num: 1, word: "ENGLISCH", row: 2, col: 0, dir: "H", clue: "Fremdsprache, in der ein 'Creep' gesungen wird" },
+            { num: 2, word: "TISCHTENNIS", row: 0, col: 8, dir: "V", clue: "Sport an der Platte mit 40-mm-Ball" },
+            { num: 3, word: "BASKETBALL", row: 1, col: 14, dir: "V", clue: "Zielscheibe aus Eisen, Spiel mit Leder und Korb" },
+            { num: 4, word: "FINLAND", row: 5, col: 4, dir: "H", clue: "Wie heißt das Land der Tausend Seen auf Englisch?" },
+            { num: 5, word: "LÖBEJÜN", row: 2, col: 3, dir: "V", clue: "Nach welcher Stadt ist die Verbandsgemeinde Wettin-Löbejün benannt?" },
+            { num: 6, word: "WETTIN", row: 6, col: 12, dir: "H", clue: "Adelsgeschlecht und gleichnamige Stadt an der Saale" },
+            { num: 7, word: "SAUNA", row: 8, col: 6, dir: "H", clue: "Der wichtigste Raum, wenn finnische Hitze gefragt ist" },
+            { num: 8, word: "JENA", row: 0, col: 1, dir: "V", clue: "Thüringer Stadt, in der Carl Zeiss Optikgeschichte schrieb" },
+            { num: 9, word: "RADIOHEAD", row: 10, col: 2, dir: "H", clue: "Band hinter dem Titel, der in Parkplätzen von Supermarktfilmen mitklingt" },
+            { num: 10, word: "MARIHUANA", row: 3, col: 17, dir: "V", clue: "Getrocknete Blüten der Hanfpflanze" },
+            { num: 11, word: "LACHKICK", row: 12, col: 7, dir: "H", clue: "Wenn die Lachmuskeln keine Pause zulassen" },
+            { num: 12, word: "GYM", row: 10, col: 12, dir: "V", clue: "Kurzwort für einen Ort, an dem man Gewichte stemmt" },
+            { num: 13, word: "BRAUN", row: 10, col: 15, dir: "V", clue: "Farbe einer Lieblingslehrerin" }
         ];
 
-        const rows = 14;
+        const rows = 15;
         const cols = 19;
         let gridData = [];
         let activeWord = null;
