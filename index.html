@@ -245,23 +245,24 @@
     <script>
         // Wortliste mit Positionen (row = Zeile, col = Spalte, dir = 'H' für Waagerecht, 'V' für Senkrecht)
         const words = [
-            { num: 1, word: "ENGLISCH", row: 2, col: 0, dir: "H", clue: "Schulfach, in dem eine Brolove entstand" },
-            { num: 2, word: "TISCHTENNIS", row: 0, col: 8, dir: "V", clue: "Sport an der Platte mit 40-mm-Ball" },
-            { num: 3, word: "BASKETBALL", row: 1, col: 14, dir: "V", clue: "Zielscheibe aus Eisen, Spiel mit Leder und Korb" },
-            { num: 4, word: "FINLAND", row: 5, col: 4, dir: "H", clue: "Wie heißt das Land der Tausend Seen auf Englisch?" },
-            { num: 5, word: "LÖBEJÜN", row: 2, col: 3, dir: "V", clue: "Geburtsort einer Legende mit Glatze" },
-            { num: 6, word: "WETTIN", row: 6, col: 12, dir: "H", clue: "Adelsgeschlecht und gleichnamige Stadt an der Saale" },
-            { num: 7, word: "SAUNA", row: 8, col: 6, dir: "H", clue: "Der wichtigste Raum, wenn finnische Hitze gefragt ist" },
-            { num: 8, word: "JENA", row: 0, col: 1, dir: "V", clue: "Heiliger Ort des 1plsd und 2cb trips" },
-            { num: 9, word: "RADIOHEAD", row: 10, col: 2, dir: "H", clue: "Wer sang von Komische Fischen?" },
-            { num: 10, word: "MARIHUANA", row: 3, col: 17, dir: "V", clue: "Getrocknete Blüten der Hanfpflanze" },
-            { num: 11, word: "LACHKICK", row: 12, col: 7, dir: "H", clue: "Lachgas vor dem Schulunterricht führt zu einem" },
-            { num: 12, word: "GYM", row: 10, col: 12, dir: "V", clue: "Kurzform von High School auf Deutsch" },
-            { num: 13, word: "BRAUN", row: 10, col: 15, dir: "V", clue: "Farbe einer Lieblingslehrerin" }
+            { num: 1, word: "ENGLISCH", row: 2, col: 7, dir: "H", clue: "Schulfach, in dem eine Brolove begann" },
+            { num: 2, word: "TISCHTENNIS", row: 0, col: 17, dir: "V", clue: "Sport an der Platte mit 40-mm-Ball" },
+            { num: 3, word: "BASKETBALL", row: 0, col: 12, dir: "V", clue: "Sportart, bei der ein Ball in einen Korb geworfen wird" },
+            { num: 4, word: "FINLAND", row: 0, col: 0, dir: "H", clue: "Englischer Name des Landes der tausend Seen" },
+            { num: 5, word: "LÖBEJÜN", row: 0, col: 3, dir: "V", clue: "Geburtsort einer Legende mit Glatze" },
+            { num: 6, word: "WETTIN", row: 3, col: 2, dir: "H", clue: "Adelsgeschlecht und gleichnamige Stadt an der Saale" },
+            { num: 7, word: "SAUNA", row: 6, col: 0, dir: "H", clue: "Hier können sich Männer ungeniert nackt anstarren" },
+            { num: 8, word: "JENA", row: 1, col: 7, dir: "V", clue: "Heiliger Ort für 1P-LSD- und 2C-B-Trips" },
+            { num: 9, word: "RADIOHEAD", row: 11, col: 8, dir: "H", clue: "Band, die „Weird Fishes/Arpeggi“ veröffentlichte" },
+            { num: 10, word: "MARIHUANA", row: 5, col: 15, dir: "V", clue: "Getrocknete Blüten der Hanfpflanze" },
+            { num: 11, word: "LACHKICK", row: 9, col: 12, dir: "H", clue: "Was Lachgas vor dem Schulunterricht auslösen kann" },
+            { num: 12, word: "GYM", row: 2, col: 9, dir: "V", clue: "US-amerikanische Kurzform für „Gymnasium“" },
+            { num: 13, word: "BRAUN", row: 4, col: 1, dir: "V", clue: "Farbe einer Lieblingslehrerin" },
+            { num: 14, word: "AMSTERDAM", row: 7, col: 5, dir: "H", clue: "Bester Ort für den kognitiven Absturz mit Volcano Classic" }
         ];
 
-        const rows = 15;
-        const cols = 19;
+        const rows = 14;
+        const cols = 20;
         let gridData = [];
         let activeWord = null;
         let activeDir = "H";
